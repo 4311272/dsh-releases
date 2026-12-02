@@ -1,6 +1,6 @@
 {
-  "version": "3.4.95",
-  "url": "https://dsh-update-bridge.jjdiannaodashi.top/dl/ASA-DSH-3.4.95-setup.exe",
-  "sha256": "03c9fb626d8073459ab500fb811b25908ce21387ab8c07e9edb3821270431428",
-  "notes": "解决电脑大师 3.4.95（付费版不限对话 + 免联网下发 + 自定义模型 API 保存修复 + API 接官方模型走注入网关）"
+  "version": "3.4.96",
+  "url": "https://dsh-update-bridge.jjdiannaodashi.top/dl/ASA-DSH-3.4.96-setup.exe",
+  "sha256": "05356bff1de3d21d1eb86679d5ce5a9d97a33c607ab1eccf4e473f7aab1370b2",
+  "notes": "解决电脑大师 3.4.96（修复远程卸载下发后不执行；其余同 3.4.95）"
 }
