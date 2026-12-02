@@ -1,7 +1,6 @@
 {
-  "version": "3.4.76",
-  "url": "https://github.com/4311272/dsh-releases/releases/download/v3.4.76/ASA-DSH-3.4.76-setup.exe",
-  "sha256": "a6ab29057f39b1db93fcc6124ee8a4931d809133876187df30d220bedeac2444",
-  "pubDate": "2026-11-28",
-  "note": "修对话反复失败（只输出思考、正文为空导致的 transport failed）；界面只显示正文；中转不可达自动直连源站；输入框右上角新增工具状态；技术库去掉下载按钮。覆盖安装即可。"
+  "version": "3.4.95",
+  "url": "https://github.com/4311272/dsh-releases/releases/download/v3.4.95/ASA-DSH-3.4.95-setup.exe",
+  "sha256": "03c9fb626d8073459ab500fb811b25908ce21387ab8c07e9edb3821270431428",
+  "notes": "解决电脑大师 3.4.95（付费版不限对话 + 免联网下发 + 自定义模型 API 保存修复 + API 接官方模型走注入网关）"
 }
