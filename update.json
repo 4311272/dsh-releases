@@ -1,6 +1,6 @@
 {
-  "version": "3.4.96",
-  "url": "https://dsh-update-bridge.jjdiannaodashi.top/dl/ASA-DSH-3.4.96-setup.exe",
-  "sha256": "05356bff1de3d21d1eb86679d5ce5a9d97a33c607ab1eccf4e473f7aab1370b2",
-  "notes": "解决电脑大师 3.4.96（修复远程卸载下发后不执行；其余同 3.4.95）"
+  "version": "3.5.0",
+  "url": "https://dsh-update-bridge.jjdiannaodashi.top/dl/ASA-DSH-3.5.0-setup.exe",
+  "sha256": "7c6ff930ef220853dbb38bffdaf39b589c793ad4c066497b90f0a74bda986605",
+  "notes": "解决电脑大师 3.5.0（路径粘贴变空白修复 + 工具链 koffi 修复 + 版本号统一 + workbuddy 免费通道恢复）"
 }
