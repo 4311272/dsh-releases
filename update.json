@@ -1,6 +1,6 @@
 {
-  "version": "3.5.0",
-  "url": "https://dsh-update-bridge.jjdiannaodashi.top/dl/ASA-DSH-3.5.0-setup.exe",
-  "sha256": "7c6ff930ef220853dbb38bffdaf39b589c793ad4c066497b90f0a74bda986605",
-  "notes": "解决电脑大师 3.5.0（路径粘贴变空白修复 + 工具链 koffi 修复 + 版本号统一 + workbuddy 免费通道恢复）"
+  "version": "3.5.1",
+  "url": "",
+  "sha256": "cdc6e3456bc9ae9f8d077b512cddf6572716af71a112440cba236ac3cd172ea5",
+  "notes": "解决电脑大师 3.5.1（安全与稳定性专项 81 项修复：授权校验、下载完整性、防篡改、会话与登录链路；模型标识升级到 1214）。安装包请在官方群向群主获取，暂不提供直链下载。"
 }
